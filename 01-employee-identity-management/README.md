@@ -11,21 +11,21 @@
 
 ## 1. Executive Summary
 
-This project simulates employee identity and access management within an enterprise environment using Microsoft Entra ID.
+This project simulates how a company manages employee identities and access using Microsoft Entra ID.
 
-The objective was to manage employee identities throughout their employment lifecycle, implement departmental access assignments, delegate administrative permissions using least privilege, and review audit logs to verify identity management activities.
+The goal was to manage employee accounts from the time they join the company until they leave, assign access based on their department, give administrators only the permissions they need, and review audit logs to verify that changes were made correctly.
 
 ## 2. Business Scenario
 
-Apex Solutions requires a centralized identity management solution to manage employees across Human Resources, Finance, Information Technology, and Customer Support.
+Apex Solutions needs a central system to manage employee accounts and access across Human Resources, Finance, Information Technology, and Customer Support.
 
-The organization needs to ensure that:
+The company needs to make sure that:
 
-- New employees receive appropriate access based on their responsibilities.
-- Employees who transfer departments do not retain unnecessary access.
-- Departing employees are prevented from continuing to access organizational resources.
-- Administrative privileges are limited to authorized responsibilities.
-- Identity management activities are recorded for accountability.
+- New employees receive the access they need to do their jobs.
+- Employees who change departments do not keep access they no longer need.
+- Employees who leave the company can no longer access company resources.
+- Administrators only have the permissions needed for their responsibilities.
+- Identity and access management activities are recorded to track who made changes.
 
 ## 3. Technical Skills Demonstrated
 
@@ -71,7 +71,7 @@ Maintaining accurate identity attributes supports employee administration and pr
 
 ![Employee account properties](screenshots/03-employee-properties.png)
 
-*Figure 3: Employee identity attributes configured for an HR Specialist.*
+*Figure 3: Employee account details configured for an HR Specialist.*
 
 ## 6. Departmental Security Groups
 
@@ -189,7 +189,7 @@ I reviewed the administrative audit logs and identified the successful Update St
 
 [View session revocation target evidence](screenshots/09b-session-revocation-target.png)
 
-Session revocation reduces the risk of continued access. Previously issued access tokens may remain valid until expiration, depending on the application and token enforcement mechanisms.
+Session revocation helps prevent employees from continuing to access company resources. However, existing access tokens may still work until they expire, depending on how the application handles them.
 
 ## 9. Administrative Audit Log Review
 
@@ -244,21 +244,21 @@ Key takeaways include:
 
 ## 13. Future Enhancements
 
-- Multi-factor authentication
-- Conditional Access
-- Automated user provisioning and deprovisioning
-- Periodic access reviews
-- Privileged Identity Management
-- Application access management
+- Multi-factor authentication (MFA)
+- Conditional Access policies
+- Automated account creation and removal
+- Regular reviews of employee access
+- Privileged Identity Management (PIM)
+- Managing user access to applications
 
-These capabilities will be explored in subsequent IAM projects, subject to licensing and lab environment availability.
+These features will be explored in future IAM projects, depending on available licenses and lab resources.
 
 ---
 
 ## Project Disclaimer
 
-This project was completed in a simulated educational environment. Employee identities and organizational scenarios are fictional. Screenshots have been sanitized to protect directory identifiers and personal account information.
+This project was completed in a practice environment for learning purposes. All employee accounts and company scenarios are fictional. Sensitive information has been removed from screenshots to protect privacy.
 
-This project does not represent production employment experience.
+This project demonstrates hands-on practice, not actual work experience in a production environment.
 
 [Return to IAM Portfolio](../README.md)
