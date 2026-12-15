@@ -1,32 +1,50 @@
-# iam-portfolio
-Hands-on Identity and Access Management portfolio demonstrating identity lifecycle management, Microsoft Entra ID, Active Directory, authentication, access governance, and IAM automation through simulated enterprise projects.
-
-# Identity & Access Management Portfolio
+# Identity & Access Management (IAM) Portfolio
 
 **Ritdyaina Thelot | IT Professional | Aspiring IAM Analyst**
 
 ## About Me
 
-I am an IT professional pursuing a career in Identity and Access Management (IAM), with a focus on identity security, access administration, and enterprise identity lifecycle management.
+I am an IT professional pursuing a career in Identity and Access Management (IAM).
 
-This portfolio documents my hands-on experience implementing identity and access management solutions in simulated enterprise environments.
+This portfolio shows my hands-on projects in identity management, access security, user administration, and cybersecurity using simulated business environments.
 
-## Practical IAM Skills
+## Featured Project
 
-- User account provisioning and administration
+### [Lab 01 — Employee Identity and Access Management](./01-employee-identity-management/README.md)
+
+**Platform:** Microsoft Entra ID  
+**Status:** Completed
+
+In this project, I:
+
+- Created and configured four employee accounts.
+- Created four departmental security groups.
+- Assigned users to security groups.
+- Implemented Role-Based Access Control (RBAC).
+- Applied the principle of least privilege.
+- Managed employee onboarding, transfer, and offboarding.
+- Disabled employee accounts and revoked sessions.
+- Reviewed administrative audit logs.
+
+[View Full Project and Screenshots](./01-employee-identity-management/README.md)
+
+## Technical Skills
+
+- Microsoft Entra ID administration
+- User provisioning and deprovisioning
 - Identity lifecycle management
-- Security group administration
+- Security group management
 - Role-Based Access Control (RBAC)
-- Principle of least privilege
-- Employee onboarding, transfer, and offboarding
+- Least privilege
+- Joiner-Mover-Leaver (JML) processes
 - Session revocation
-- Administrative audit log analysis
+- Audit log analysis
 
-## IAM Projects
+## IAM Project Roadmap
 
 | Lab | Project | Status |
 | --- | --- | --- |
-| 01 | Employee Identity and Access Management | Completed |
+| 01 | [Employee Identity and Access Management](./01-employee-identity-management/README.md) | Completed |
 | 02 | Authentication and Access Security | Planned |
 | 03 | On-Premises Active Directory | Planned |
 | 04 | Single Sign-On and Application Access | Planned |
@@ -37,10 +55,13 @@ This portfolio documents my hands-on experience implementing identity and access
 
 ## Tools and Technologies
 
-**Hands-on IAM experience:**
-- Microsoft Entra ID
+Currently used:
 
-**Planned lab technologies:**
+- Microsoft Entra ID
+- Microsoft Entra Admin Center
+
+Planned:
+
 - Active Directory
 - PowerShell
 - Microsoft Entra Identity Governance
@@ -51,14 +72,6 @@ This portfolio documents my hands-on experience implementing identity and access
 - Microsoft SC-900 — Currently studying
 - Microsoft SC-300 — Planned
 
-## Portfolio Objectives
-
-- Implement secure identity lifecycle processes.
-- Reduce unauthorized access through least privilege.
-- Develop practical identity administration and troubleshooting skills.
-- Document technical implementations and security decisions.
-- Apply IAM principles to realistic business scenarios.
-
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/ritdyaina/)
@@ -66,4 +79,4 @@ This portfolio documents my hands-on experience implementing identity and access
 
 ---
 
-All projects in this repository are hands-on educational labs conducted in simulated environments and do not represent production employment experience.
+All projects are hands-on educational labs completed in simulated environments. They demonstrate practical technical skills and do not represent production employment experience.
